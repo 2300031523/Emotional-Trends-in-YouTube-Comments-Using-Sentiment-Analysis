@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotional Trends on YouTube</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Emotional Trends on YouTube Comments</h1>
+        <p>Analyze audience emotions using AI</p>
+
+        <div class="input-box">
+            <input type="text" id="videoUrl" placeholder="Enter YouTube Video URL">
+            <button onclick="analyze()">Analyze</button>
+        </div>
+         
+
+        <div class="results" id="resultsSection" style="display:none;">
+            <h2>Sentiment Analysis Result</h2>
+            <div class="chart-container">
+    <canvas id="pieChart"></canvas>
+</div>
+        </div>
+    </div>
+    
+    
+
+    <div class="dashboard">
+
+    <div class="chart-container">
+        <canvas id="pieChart"></canvas>
+    </div>
+
+    <div class="stats-card">
+        <h3>Total Comments: <span id="total"></span></h3>
+        <p>😊 Positive: <span id="pos"></span></p>
+        <p>😡 Negative: <span id="neg"></span></p>
+        <p>😐 Neutral: <span id="neu"></span></p>
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
